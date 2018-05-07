@@ -10,7 +10,7 @@ Is a rectangle of a speciic value
 1 1 1
 1 1 1 Example return true
 1 1 1 Not true
-1 1
+1 1 0
 
 # Variables
 ## console
