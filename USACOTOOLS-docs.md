@@ -1,3 +1,5 @@
+# NOTICE:Please read
+This documentation is outdated. Please refer to the javadoc branch!!!!!!!!
 # Methods
 ## exit(ERRORCODE) ERROR CODE IS OPTIONAL
 Exits the program
