@@ -1,1 +1,1 @@
-This repo is owned by ACS also. See [here for website](https://theacs.pythonanywhere.com)
+[Content deleted]
